@@ -19,6 +19,6 @@
     "@electron-forge/maker-dmg": "^8.0.1",
     "electron": "^45.6.1",
     "ts-node": "^10.9.2",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
