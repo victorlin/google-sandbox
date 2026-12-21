@@ -15,7 +15,7 @@
   "author": "Victor Lin",
   "license": "Apache-2.0",
   "devDependencies": {
-    "@electron-forge/cli": "^8.0.1",
+    "@electron-forge/cli": "^8.1.2",
     "@electron-forge/maker-dmg": "^8.0.1",
     "electron": "^45.6.1",
     "ts-node": "^10.9.2",
