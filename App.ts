@@ -351,6 +351,18 @@ menu.append(new MenuItem({
                 createWindow({ url })
             }
         },
+        {
+            role: 'help',
+            label: 'Open Gemini',
+            accelerator: process.platform === 'darwin' ? 'Cmd+8' : 'Ctrl+8',
+            click: () => {
+                let url = 'https://gemini.google.com'
+                if (selectedAccount) {
+                    url = `https://accounts.google.com/AccountChooser?continue=https://gemini.google.com&Email=${selectedAccount}`
+                }
+                createWindow({ url })
+            }
+        },
         { type: 'separator' },
         {
             role: 'help',
